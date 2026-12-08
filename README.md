@@ -4,7 +4,7 @@ Aplicação web para pesquisar jogos, ordenar os resultados e salvar favoritos.
 
 Trabalho prático de Desenvolvimento Web I, 3º trimestre.
 
-Mikael Silocchi e "Arthur Roque"
+Autores: Mikael Silocchi e Arthur Roque
 
 ## API usada
 
