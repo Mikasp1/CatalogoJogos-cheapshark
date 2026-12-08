@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: #f2f3f7;
+  color: #1d1f27;
+}
+
+header,
+footer {
+  background: #1f2347;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+footer a {
+  color: #ffd166;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h2 {
+  margin: 1.5rem 0 1rem;
+}
+
+/* Formulário: em coluna no celular */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #767a8c;
+  border-radius: 6px;
+}
+
+button {
+  background: #3a45a8;
+  border-color: #3a45a8;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+#mensagem {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+#mensagem.erro {
+  color: #a4161a;
+}
+
+/* Cartões em grade */
+.grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.cartao img,
+.sem-imagem {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background: #d9dbe5;
+}
+
+.sem-imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartao-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.3rem;
+  padding: 0.8rem;
+}
+
+.cartao-texto button {
+  margin-top: auto;
+}
+
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+#lista-favoritos {
+  list-style: none;
+}
+
+#lista-favoritos li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: #ffffff;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  form {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  #campo-busca {
+    flex: 1;
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Computador */
+@media (min-width: 900px) {
+  .grade {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

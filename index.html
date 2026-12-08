@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Jogos</h1>
+    <p>Pesquise jogos e salve os seus favoritos.</p>
+  </header>
+
+  <main>
+    <section aria-label="Busca">
+      <form id="form-busca">
+        <label for="campo-busca">Nome do jogo</label>
+        <input type="search" id="campo-busca" placeholder="Ex.: Bioshock">
+
+        <label for="ordem">Ordenar por</label>
+        <select id="ordem">
+          <option value="">Padrão</option>
+          <option value="Title">Nome (A-Z)</option>
+          <option value="Release">Data de lançamento</option>
+          <option value="Metacritic">Nota Metacritic</option>
+          <option value="Price">Preço</option>
+        </select>
+
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+
+    <p id="mensagem" role="status"></p>
+
+    <section aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados">Jogos</h2>
+      <div id="lista-jogos" class="grade"></div>
+
+      <nav class="paginacao" aria-label="Paginação">
+        <button type="button" id="anterior" disabled>Anterior</button>
+        <span id="pagina">Página 1</span>
+        <button type="button" id="proximo" disabled>Próximo</button>
+      </nav>
+    </section>
+
+    <section aria-labelledby="titulo-favoritos">
+      <h2 id="titulo-favoritos">Meus favoritos</h2>
+      <ul id="lista-favoritos"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dados da api: <a href="https://www.cheapshark.com/" target="_blank" rel="noopener">CheapShark</a>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
